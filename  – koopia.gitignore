@@ -1,0 +1,9 @@
+/build/
+/.offset_cache/
+__pycache__/
+*.obj
+*.pdb
+*.log
+/RRExternal*.exe
+/RRExternal.ini
+/generated/runtime_offsets.ini
